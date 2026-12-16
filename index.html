@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elmario Isufaj | Licensed National Tour Guide &amp; Freelancer</title>
+  <meta name="description" content="Official portfolio of Elmario Isufaj — Licensed National Tour Guide and Freelancer based in Tirana, Albania, with a Bachelor's degree in Tourism and IT." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div id="loader" class="loader-overlay" aria-hidden="true">
+    <div class="loader-content">
+      <div class="loader-ring"></div>
+      <span class="loader-brand">ELMARIO ISUFAJ</span>
+      <span class="loader-sub">Tirana, Albania</span>
+    </div>
+  </div>
+
+  <!-- Ambient Animated Background -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+    <div class="glow-orb orb-3"></div>
+    <div id="particles-container" class="particles-container"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header id="navbar" class="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="brand-logo" aria-label="Elmario Isufaj Home">
+        <span class="brand-mark">EI</span>
+        <span class="brand-text">Elmario Isufaj</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active" data-section="home">Home</a>
+        <a href="#about" class="nav-link" data-section="about">About</a>
+        <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+        <a href="#experience" class="nav-link" data-section="experience">Experience</a>
+        <a href="#education" class="nav-link" data-section="education">Education</a>
+        <a href="#languages" class="nav-link" data-section="languages">Languages</a>
+        <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-sm btn-primary nav-cta">Get in Touch</a>
+        <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Open Menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-backdrop" id="drawer-backdrop"></div>
+    <div class="mobile-drawer-panel">
+      <div class="mobile-drawer-header">
+        <span class="brand-text">Navigation</span>
+        <button id="mobile-close-btn" class="mobile-close-btn" aria-label="Close Menu">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+      <nav class="mobile-nav-links" aria-label="Mobile Navigation">
+        <a href="#home" class="mobile-nav-link active" data-section="home">Home</a>
+        <a href="#about" class="mobile-nav-link" data-section="about">About</a>
+        <a href="#skills" class="mobile-nav-link" data-section="skills">Skills</a>
+        <a href="#experience" class="mobile-nav-link" data-section="experience">Experience</a>
+        <a href="#education" class="mobile-nav-link" data-section="education">Education</a>
+        <a href="#languages" class="mobile-nav-link" data-section="languages">Languages</a>
+        <a href="#contact" class="mobile-nav-link" data-section="contact">Contact</a>
+      </nav>
+      <div class="mobile-drawer-footer">
+        <a href="mailto:Eisufaj40@gmail.com" class="btn btn-primary btn-full">
+          <i data-lucide="mail"></i> Send Email
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- 2. HERO SECTION -->
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="location-pill">
+            <span class="pulse-dot"></span>
+            <i data-lucide="map-pin"></i>
+            <span>Tirana, Albania</span>
+          </div>
+
+          <h1 class="hero-title">
+            Elmario <span class="text-gradient">Isufaj</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Licensed National Tour Guide <span class="divider">|</span> Freelancer
+          </p>
+
+          <p class="hero-description">
+            Discover Albania through authentic experiences, local knowledge, and professional guidance. I combine tourism expertise, communication skills, and international experience to create memorable journeys for visitors.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#experience" class="btn btn-primary">
+              <span>Explore My Experience</span>
+              <i data-lucide="arrow-down-right"></i>
+            </a>
+            <a href="#contact" class="btn btn-outline">
+              <span>Contact Me</span>
+              <i data-lucide="send"></i>
+            </a>
+          </div>
+
+          <div class="hero-badges">
+            <div class="mini-badge">
+              <i data-lucide="shield-check"></i>
+              <span>National Tour Guide License</span>
+            </div>
+            <div class="mini-badge">
+              <i data-lucide="graduation-cap"></i>
+              <span>B.Sc. Tourism &amp; IT</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dedicated Space for Professional Profile Photograph -->
+        <div class="hero-visual reveal delay-1">
+          <div class="portrait-card glass-card">
+            <div class="portrait-glow"></div>
+            <div class="portrait-frame" id="portrait-frame">
+              <img id="profile-preview" src="" alt="Elmario Isufaj — Licensed National Tour Guide" class="profile-img hidden" />
+              <div id="portrait-placeholder" class="portrait-placeholder">
+                <div class="placeholder-icon">
+                  <i data-lucide="user"></i>
+                </div>
+                <p class="placeholder-title">Professional Portrait</p>
+                <p class="placeholder-hint">Dedicated space for Elmario Isufaj's profile photograph</p>
+                <label for="photo-upload" class="btn btn-sm btn-glass upload-trigger">
+                  <i data-lucide="camera"></i>
+                  <span>Preview Photo</span>
+                </label>
+                <input type="file" id="photo-upload" accept="image/*" class="sr-only" />
+              </div>
+            </div>
+            <div class="portrait-caption">
+              <div>
+                <strong>Elmario Isufaj</strong>
+                <span>Licensed National Tour Guide</span>
+              </div>
+              <span class="status-tag">Available for Guiding</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ABOUT ME -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Profile &amp; Background</span>
+          <h2 class="section-title">About Me</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text-card glass-card reveal">
+            <p class="lead-paragraph">
+              I am a licensed national tour guide with a bachelor's degree in Tourism and IT, based in Tirana, Albania.
+            </p>
+            <p>
+              My professional background spans tourism, restaurant management, forex trading, and call center operations. These experiences have helped me develop strong communication, customer service, marketing, and organizational skills.
+            </p>
+            <p>
+              I am currently building my freelance career, focusing on providing visitors with authentic, informative, and memorable experiences throughout Albania.
+            </p>
+          </div>
+
+          <div class="highlights-grid reveal delay-1">
+            <div class="highlight-card glass-card">
+              <div class="highlight-icon">
+                <i data-lucide="compass"></i>
+              </div>
+              <h3>National Coverage</h3>
+              <p>Licensed to guide visitors across Albania's cultural, historical, and natural destinations.</p>
+            </div>
+
+            <div class="highlight-card glass-card">
+              <div class="highlight-icon">
+                <i data-lucide="laptop"></i>
+              </div>
+              <h3>Tourism &amp; IT Degree</h3>
+              <p>Academic foundation blending hospitality management with modern digital literacy.</p>
+            </div>
+
+            <div class="highlight-card glass-card">
+              <div class="highlight-icon">
+                <i data-lucide="users"></i>
+              </div>
+              <h3>Hospitality &amp; Service</h3>
+              <p>Hands-on leadership in restaurant management and international client communication.</p>
+            </div>
+
+            <div class="highlight-card glass-card">
+              <div class="highlight-icon">
+                <i data-lucide="briefcase"></i>
+              </div>
+              <h3>Freelance Focus</h3>
+              <p>Tailored, authentic, and informative itineraries designed around visitor interests.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PROFESSIONAL SKILLS -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Core Competencies</span>
+          <h2 class="section-title">Professional Skills</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card glass-card reveal">
+            <div class="skill-top">
+              <div class="skill-icon"><i data-lucide="message-square"></i></div>
+              <span class="skill-tag">Interpersonal</span>
+            </div>
+            <h3>Communication</h3>
+            <p>Clear, engaging storytelling and cross-cultural communication tailored to international travelers and teams.</p>
+            <div class="skill-bar-track" aria-hidden="true">
+              <div class="skill-bar-fill"></div>
+            </div>
+          </article>
+
+          <article class="skill-card glass-card reveal delay-1">
+            <div class="skill-top">
+              <div class="skill-icon"><i data-lucide="megaphone"></i></div>
+              <span class="skill-tag">Growth</span>
+            </div>
+            <h3>Marketing</h3>
+            <p>Promoting destinations, guest experiences, and freelance tourism services with strategic positioning.</p>
+            <div class="skill-bar-track" aria-hidden="true">
+              <div class="skill-bar-fill"></div>
+            </div>
+          </article>
+
+          <article class="skill-card glass-card reveal delay-2">
+            <div class="skill-top">
+              <div class="skill-icon"><i data-lucide="map"></i></div>
+              <span class="skill-tag">Licensed</span>
+            </div>
+            <h3>Tour Guiding</h3>
+            <p>Delivering structured, informative, and authentic guided experiences across Albania's heritage and landscapes.</p>
+            <div class="skill-bar-track" aria-hidden="true">
+              <div class="skill-bar-fill"></div>
+            </div>
+          </article>
+
+          <article class="skill-card glass-card reveal">
+            <div class="skill-top">
+              <div class="skill-icon"><i data-lucide="utensils"></i></div>
+              <span class="skill-tag">Operations</span>
+            </div>
+            <h3>Restaurant Management</h3>
+            <p>Coordinating daily hospitality operations, team workflows, quality standards, and guest satisfaction.</p>
+            <div class="skill-bar-track" aria-hidden="true">
+              <div class="skill-bar-fill"></div>
+            </div>
+          </article>
+
+          <article class="skill-card glass-card reveal delay-1">
+            <div class="skill-top">
+              <div class="skill-icon"><i data-lucide="candlestick-chart"></i></div>
+              <span class="skill-tag">Analytical</span>
+            </div>
+            <h3>Forex Trading</h3>
+            <p>Disciplined market analysis, risk awareness, and structured decision-making in fast-moving environments.</p>
+            <div class="skill-bar-track" aria-hidden="true">
+              <div class="skill-bar-fill"></div>
+            </div>
+          </article>
+
+          <article class="skill-card glass-card reveal delay-2">
+            <div class="skill-top">
+              <div class="skill-icon"><i data-lucide="headphones"></i></div>
+              <span class="skill-tag">Client Care</span>
+            </div>
+            <h3>Customer Service</h3>
+            <p>Responsive problem-solving and attentive support built through call center and hospitality roles.</p>
+            <div class="skill-bar-track" aria-hidden="true">
+              <div class="skill-bar-fill"></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PROFESSIONAL EXPERIENCE -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Career Path</span>
+          <h2 class="section-title">Professional Experience</h2>
+          <p class="section-subtitle">Click any role card to inspect details or customize editable placeholders.</p>
+        </div>
+
+        <div class="timeline-wrapper">
+          <div class="timeline-line" aria-hidden="true"></div>
+
+          <!-- Role 1 -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker">
+              <i data-lucide="compass"></i>
+            </div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-header">
+                <div>
+                  <span class="role-badge">Current Focus &bull; Freelance</span>
+                  <h3>Tour Guide</h3>
+                </div>
+                <span class="placeholder-chip" contenteditable="true" title="Click to edit organization or dates">[Organization / Dates Placeholder]</span>
+              </div>
+              <p>
+                Leading visitors through Albania with informative commentary, local cultural context, and smooth itinerary coordination to create memorable travel experiences.
+              </p>
+              <div class="editable-note" contenteditable="true" title="Click to add optional highlights">
+                [Optional: Add specific tour routes, partner agencies, or key highlights here]
+              </div>
+            </div>
+          </article>
+
+          <!-- Role 2 -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker">
+              <i data-lucide="utensils-crossed"></i>
+            </div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-header">
+                <div>
+                  <span class="role-badge">Hospitality Leadership</span>
+                  <h3>Restaurant Manager</h3>
+                </div>
+                <span class="placeholder-chip" contenteditable="true" title="Click to edit organization or dates">[Organization / Dates Placeholder]</span>
+              </div>
+              <p>
+                Oversaw day-to-day restaurant operations, coordinated staff, maintained high customer service standards, and ensured welcoming dining experiences for local and international guests.
+              </p>
+              <div class="editable-note" contenteditable="true" title="Click to add optional highlights">
+                [Optional: Add venue name, location, or operational responsibilities here]
+              </div>
+            </div>
+          </article>
+
+          <!-- Role 3 -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker">
+              <i data-lucide="trending-up"></i>
+            </div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-header">
+                <div>
+                  <span class="role-badge">Financial Markets</span>
+                  <h3>Forex Trader</h3>
+                </div>
+                <span class="placeholder-chip" contenteditable="true" title="Click to edit timeframe or details">[Independent / Dates Placeholder]</span>
+              </div>
+              <p>
+                Analyzed currency market movements, applied disciplined risk management, and developed strong organizational and analytical focus under dynamic conditions.
+              </p>
+              <div class="editable-note" contenteditable="true" title="Click to add optional highlights">
+                [Optional: Add trading focus or analytical tools here]
+              </div>
+            </div>
+          </article>
+
+          <!-- Role 4 -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker">
+              <i data-lucide="headset"></i>
+            </div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-header">
+                <div>
+                  <span class="role-badge">Client Operations</span>
+                  <h3>Call Center Agent</h3>
+                </div>
+                <span class="placeholder-chip" contenteditable="true" title="Click to edit organization or dates">[Organization / Dates Placeholder]</span>
+              </div>
+              <p>
+                Handled high-volume customer inquiries with professionalism, strengthening active listening, clear verbal communication, and structured issue resolution.
+              </p>
+              <div class="editable-note" contenteditable="true" title="Click to add optional highlights">
+                [Optional: Add company name, campaign focus, or languages supported here]
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. EDUCATION & CERTIFICATIONS -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Academic &amp; Official Credentials</span>
+          <h2 class="section-title">Education &amp; Certifications</h2>
+        </div>
+
+        <div class="credentials-grid">
+          <article class="credential-card glass-card reveal">
+            <div class="credential-accent"></div>
+            <div class="credential-icon">
+              <i data-lucide="graduation-cap"></i>
+            </div>
+            <span class="credential-label">Education</span>
+            <h3>Bachelor's Degree in Tourism and IT</h3>
+            <p>
+              Interdisciplinary academic training combining tourism management, cultural hospitality, and information technology systems.
+            </p>
+            <div class="credential-meta">
+              <i data-lucide="map-pin"></i>
+              <span>Albania</span>
+            </div>
+          </article>
+
+          <article class="credential-card glass-card reveal delay-1">
+            <div class="credential-accent"></div>
+            <div class="credential-icon">
+              <i data-lucide="award"></i>
+            </div>
+            <span class="credential-label">Certification</span>
+            <h3>National Tour Guide License</h3>
+            <p>
+              Official national credential authorizing professional tour guiding services across cultural, historical, and natural sites in Albania.
+            </p>
+            <div class="credential-meta">
+              <i data-lucide="check-circle-2"></i>
+              <span>Licensed National Guide</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. LANGUAGES -->
+    <section id="languages" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Multilingual Communication</span>
+          <h2 class="section-title">Languages</h2>
+        </div>
+
+        <div class="languages-grid">
+          <div class="language-card glass-card reveal">
+            <div class="lang-header">
+              <div class="lang-code">SQ</div>
+              <span class="lang-level-badge level-native">Native</span>
+            </div>
+            <h3>Albanian</h3>
+            <div class="lang-dots" aria-label="Native proficiency">
+              <span class="dot filled"></span>
+              <span class="dot filled"></span>
+              <span class="dot filled"></span>
+              <span class="dot filled"></span>
+            </div>
+          </div>
+
+          <div class="language-card glass-card reveal delay-1">
+            <div class="lang-header">
+              <div class="lang-code">EN</div>
+              <span class="lang-level-badge level-pro">Professional</span>
+            </div>
+            <h3>English</h3>
+            <div class="lang-dots" aria-label="Professional proficiency">
+              <span class="dot filled"></span>
+              <span class="dot filled"></span>
+              <span class="dot filled"></span>
+              <span class="dot"></span>
+            </div>
+          </div>
+
+          <div class="language-card glass-card reveal delay-2">
+            <div class="lang-header">
+              <div class="lang-code">NL</div>
+              <span class="lang-level-badge level-basic">Basic</span>
+            </div>
+            <h3>Dutch</h3>
+            <div class="lang-dots" aria-label="Basic proficiency">
+              <span class="dot filled"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. CONTACT SECTION -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="contact-box glass-card reveal">
+          <div class="contact-glow" aria-hidden="true"></div>
+
+          <div class="contact-header">
+            <span class="section-eyebrow">Let's Connect</span>
+            <h2 class="section-title">Plan a Journey or Collaborate</h2>
+            <p class="contact-intro">
+              Available for private tours, group itineraries, and collaborations with international travel agencies across Albania.
+            </p>
+          </div>
+
+          <div class="contact-details-grid">
+            <a href="mailto:Eisufaj40@gmail.com" class="contact-item">
+              <div class="contact-icon"><i data-lucide="mail"></i></div>
+              <div>
+                <span class="contact-label">Email</span>
+                <strong>Eisufaj40@gmail.com</strong>
+              </div>
+            </a>
+
+            <a href="tel:+355695135929" class="contact-item">
+              <div class="contact-icon"><i data-lucide="phone"></i></div>
+              <div>
+                <span class="contact-label">Phone</span>
+                <strong>+355 69 513 5929</strong>
+              </div>
+            </a>
+
+            <div class="contact-item">
+              <div class="contact-icon"><i data-lucide="map-pin"></i></div>
+              <div>
+                <span class="contact-label">Location</span>
+                <strong>Tirana, Albania</strong>
+              </div>
+            </div>
+
+            <a href="https://github.com/elmarioi" target="_blank" rel="noopener noreferrer" class="contact-item">
+              <div class="contact-icon"><i data-lucide="github"></i></div>
+              <div>
+                <span class="contact-label">GitHub</span>
+                <strong>github.com/elmarioi</strong>
+              </div>
+            </a>
+          </div>
+
+          <div class="contact-actions">
+            <a href="mailto:Eisufaj40@gmail.com?subject=Tour%20Inquiry%20-%20Elmario%20Isufaj" class="btn btn-primary">
+              <i data-lucide="mail"></i>
+              <span>Send Email</span>
+            </a>
+            <a href="tel:+355695135929" class="btn btn-outline">
+              <i data-lucide="phone-call"></i>
+              <span>Call Me</span>
+            </a>
+            <a href="https://github.com/elmarioi" target="_blank" rel="noopener noreferrer" class="btn btn-glass">
+              <i data-lucide="github"></i>
+              <span>Visit GitHub</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; <span id="year"></span> Elmario Isufaj. Licensed National Tour Guide &amp; Freelancer &bull; Tirana, Albania.</p>
+      <a href="#home" class="back-to-top" aria-label="Back to top">
+        <span>Back to Top</span>
+        <i data-lucide="arrow-up"></i>
+      </a>
+    </div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
